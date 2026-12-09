@@ -7,7 +7,8 @@ YOLO Dataset Splitter is a local macOS web app for creating reproducible train/v
 Requirements: macOS, Node.js 20+, and Chrome or Edge.
 
 ```bash
-cd /Users/anurag/Desktop/yolo-dataset-splitter
+git clone https://github.com/anuragpareek016/yolo-dataset-splitter.git
+cd yolo-dataset-splitter
 npm install
 npm run dev -- --host 127.0.0.1 --port 5174
 ```
